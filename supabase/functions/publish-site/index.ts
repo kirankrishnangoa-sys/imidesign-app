@@ -3,7 +3,12 @@
 // (articles, blog home, categories, RSS feed, blog sitemap) into the website's own layout, copies images,
 // and deploys only the changed files to Netlify. The rest of the website is left exactly as it is.
 //
-// Secrets (Edge Functions → Secrets):
+// Secrets (Edge Functions → Secrets). Two ways to publish; GitHub is used when GITHUB_TOKEN is set:
+//   GITHUB_TOKEN      a fine-grained GitHub token with "Contents: read and write" on the website repo only
+//   GITHUB_REPO       kirankrishnangoa-sys/imidesign-website (the website files are in its site/ folder)
+//   GITHUB_BRANCH     main (optional)
+//   The function commits the changed pages to the repo, and Netlify deploys the commit in about a minute.
+// or, for a website that isn't connected to GitHub:
 //   NETLIFY_TOKEN     a Netlify personal access token (User settings → Applications → New access token)
 //   NETLIFY_SITE_ID   the website's Site ID (Netlify → Site configuration → Site details)
 //   SITE_URL          https://imidesign.in
@@ -265,12 +270,43 @@ export function renderProjects(input: Project[], shell: string, d: SiteData): Fi
 
 /* ============================== publishing ============================== */
 const json = (b: unknown, status = 200) => new Response(JSON.stringify(b, null, 1), { status, headers: { "Content-Type": "application/json", "Access-Control-Allow-Origin": "*", "Access-Control-Allow-Headers": "authorization, x-client-info, apikey, content-type, x-cron-secret" } });
-async function sha1(data: Uint8Array) { return Array.from(new Uint8Array(await crypto.subtle.digest("SHA-1", data))).map((b) => b.toString(16).padStart(2, "0")).join(""); }
+async function sha1(data: Uint8Array) { return Array.from(new Uint8Array(await crypto.subtle.digest("SHA-1", data as BufferSource))).map((b) => b.toString(16).padStart(2, "0")).join(""); }
 const enc = new TextEncoder();
 /** files this function owns: the blog (but not images), the project pages, and their sitemaps.
  *  Drawing images under /projects/ come with the website upload and are kept. */
 const isRendered = (path: string) => path === "/sitemap-blog.xml" || path === "/sitemap-projects.xml" || path === "/marine/projects.json" || (path.startsWith("/blog/") && !path.startsWith("/blog/media/"))
   || (path.startsWith("/projects/") && path.endsWith(".html"));
+
+/** Commit the rendered pages to the website repo (files live under site/). Only changed files are written;
+ *  pages this function owns that are no longer published are removed. Netlify deploys the commit itself. */
+export async function publishToGitHub(tok: string, repo: string, branch: string, files: Files, owned: (p: string) => boolean, by: string) {
+  const gh = async (path: string, init: RequestInit = {}) => {
+    const r = await fetch(`https://api.github.com/repos/${repo}${path}`, { ...init, headers: { Authorization: `Bearer ${tok}`, Accept: "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28", "User-Agent": "imi-publish-site", ...(init.headers || {}) } });
+    if (!r.ok) throw new Error(`GitHub refused ${init.method || "GET"} ${path.split("?")[0]} (${r.status}): ` + (await r.text()).slice(0, 160));
+    return r.json();
+  };
+  const ref = await gh(`/git/ref/heads/${branch}`), head = ref.object.sha;
+  const commit = await gh(`/git/commits/${head}`);
+  const tree = await gh(`/git/trees/${commit.tree.sha}?recursive=1`);
+  if (tree.truncated) throw new Error("The website repo is too large to read in one go.");
+  const existing: Record<string, string> = {};
+  for (const t of tree.tree) if (t.type === "blob" && t.path.startsWith("site/")) existing[t.path.slice(4)] = t.sha;
+  const b64 = (u8: Uint8Array) => { let s = ""; for (let i = 0; i < u8.length; i += 0x8000) s += String.fromCharCode(...u8.subarray(i, i + 0x8000)); return btoa(s); };
+  const entries: { path: string; mode: string; type: string; sha: string | null }[] = [];
+  for (const [path, body] of Object.entries(files)) {
+    const bytes = typeof body === "string" ? enc.encode(body) : body;
+    const head_ = enc.encode(`blob ${bytes.length}\0`), all = new Uint8Array(head_.length + bytes.length); all.set(head_); all.set(bytes, head_.length);
+    if (existing[path] === await sha1(all)) continue; // unchanged
+    const blob = await gh("/git/blobs", { method: "POST", body: JSON.stringify({ content: b64(bytes), encoding: "base64" }) });
+    entries.push({ path: "site" + path, mode: "100644", type: "blob", sha: blob.sha });
+  }
+  for (const path of Object.keys(existing)) if (owned(path) && !(path in files)) entries.push({ path: "site" + path, mode: "100644", type: "blob", sha: null });
+  if (!entries.length) return { changed: 0, commit: head };
+  const nt = await gh("/git/trees", { method: "POST", body: JSON.stringify({ base_tree: commit.tree.sha, tree: entries }) });
+  const nc = await gh("/git/commits", { method: "POST", body: JSON.stringify({ message: `Website: blog and projects published by ${by}`, tree: nt.sha, parents: [head] }) });
+  await gh(`/git/refs/heads/${branch}`, { method: "PATCH", body: JSON.stringify({ sha: nc.sha }) });
+  return { changed: entries.length, commit: nc.sha };
+}
 
 async function serve(req: Request) {
   if (req.method === "OPTIONS") return json("ok");
@@ -291,8 +327,10 @@ async function serve(req: Request) {
     if (!m || !["admin", "manager"].includes(m.role)) return json({ error: "Only admins and managers can publish the website." }, 403);
     by = m.name;
   }
-  const token = Deno.env.get("NETLIFY_TOKEN"), siteId = Deno.env.get("NETLIFY_SITE_ID"), site = (Deno.env.get("SITE_URL") || "https://imidesign.in").replace(/\/+$/, "");
-  if (!dry && (!token || !siteId)) return json({ error: "Publishing isn't set up yet: add NETLIFY_TOKEN and NETLIFY_SITE_ID in Supabase secrets (see the setup guide)." }, 500);
+  const site = (Deno.env.get("SITE_URL") || "https://imidesign.in").replace(/\/+$/, "");
+  const ghToken = Deno.env.get("GITHUB_TOKEN"), ghRepo = Deno.env.get("GITHUB_REPO") || "", ghBranch = Deno.env.get("GITHUB_BRANCH") || "main";
+  const token = Deno.env.get("NETLIFY_TOKEN"), siteId = Deno.env.get("NETLIFY_SITE_ID");
+  if (!dry && !(ghToken && ghRepo) && (!token || !siteId)) return json({ error: "Publishing isn't set up yet: add GITHUB_TOKEN and GITHUB_REPO (or NETLIFY_TOKEN and NETLIFY_SITE_ID) in Supabase secrets (see the setup guide)." }, 500);
   const api = Deno.env.get("NETLIFY_API_URL") || "https://api.netlify.com/api/v1";
   const nf = (path: string, init: RequestInit = {}) => fetch(api + path, { ...init, headers: { Authorization: `Bearer ${token}`, ...(init.headers || {}) } });
   const log = (status: string, message: string, files = 0) => dry ? Promise.resolve() : db.from("site_publishes").insert({ status, message, files, by_name: by });
@@ -325,6 +363,14 @@ async function serve(req: Request) {
     for (const [path, src] of Object.entries(media)) { const r = await fetch(src); if (!r.ok) throw new Error("Couldn't copy image " + src); files[path] = new Uint8Array(await r.arrayBuffer()); }
     if (dry) return json({ dry: true, posts: posts.length, projects: projects.length, files: Object.keys(files).sort() });
 
+    if (ghToken && ghRepo) {
+      const r = await publishToGitHub(ghToken, ghRepo, ghBranch, files, (p) => isRendered(p) && (!!projRows || !(p.startsWith("/projects/") || p === "/sitemap-projects.xml")), by);
+      const msg = `${posts.length} article${posts.length === 1 ? "" : "s"}${projRows ? ` and ${projects.length} project${projects.length === 1 ? "" : "s"}` : ""} live; ` +
+        (r.changed ? `${r.changed} file${r.changed === 1 ? "" : "s"} changed, on the website in about a minute` : "nothing had changed");
+      await log("published", msg, r.changed);
+      return json({ ok: true, state: "ready", commit: r.commit, posts: posts.length, uploaded: r.changed, message: msg });
+    }
+
     // merge with what's live: keep every other file, replace the blog
     const cur = await nf(`/sites/${siteId}/files`); if (!cur.ok) throw new Error("Netlify didn't accept the token or site ID (" + cur.status + ")");
     const live: { path: string; sha: string }[] = await cur.json();
@@ -339,7 +385,7 @@ async function serve(req: Request) {
       if (!bySha[h]) throw new Error("Netlify asked for a file this function doesn't have: " + h);
       const path = byShaPath[h].split("/").map(encodeURIComponent).join("/");
       let ok = false;
-      for (let t = 0; t < 3 && !ok; t++) ok = (await nf(`/deploys/${d.id}/files${path}`, { method: "PUT", headers: { "Content-Type": "application/octet-stream" }, body: bySha[h] })).ok;
+      for (let t = 0; t < 3 && !ok; t++) ok = (await nf(`/deploys/${d.id}/files${path}`, { method: "PUT", headers: { "Content-Type": "application/octet-stream" }, body: bySha[h] as BodyInit })).ok;
       if (!ok) throw new Error("Couldn't upload " + byShaPath[h]);
     }
     let state = d.state || "";
