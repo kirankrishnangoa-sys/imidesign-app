@@ -1,0 +1,199 @@
+[
+ {
+  "slug": "fire-protection-dabolim",
+  "sort_order": 1,
+  "short": "Fire protection, Dabolim",
+  "title": "Fire protection design for a residential and commercial building, Dabolim",
+  "heading": "Fire protection design for a residential and commercial building in Dabolim",
+  "seo_title": "Fire Protection Design, Dabolim, Goa | IMI Design Project",
+  "excerpt": "Fire protection design to NBC 2016 and IS 15105 for a basement plus six-floor building in Dabolim, Goa: downcomer, sprinklers and terrace fire pump.",
+  "keywords": "fire protection design Goa, fire fighting design Dabolim, downcomer system NBC, sprinkler design basement parking, fire NOC drawings Goa, IS 15105",
+  "location": "Dabolim, Mormugao, Goa",
+  "summary": "Downcomer, hose reels, basement and shop sprinklers, terrace tank and fire pump for a building with basement parking, ground-floor shops and six upper floors.",
+  "lede": "Basement parking, shops on the ground floor and apartments on six floors above. We designed the complete fire protection system to the National Building Code for its height and occupancy.",
+  "services": [
+   "services/fire-protection-design/"
+  ],
+  "facts": [
+   [
+    "Location",
+    "Dabolim, Mormugao, Goa"
+   ],
+   [
+    "Service",
+    "Fire protection design"
+   ],
+   [
+    "Building",
+    "Basement, ground and six floors"
+   ],
+   [
+    "Codes",
+    "NBC 2016 Part 4, IS 15105:2021, IS 3844, IS 13039"
+   ],
+   [
+    "Package",
+    "6 A0 sheets, March 2026"
+   ]
+  ],
+  "cover_url": "/projects/dabolim-fire-schematic.png",
+  "cover_alt": "Fire protection schematic of a basement plus six-floor building in Dabolim, Goa, with terrace tank, fire pump, downcomer, hose reels and fire brigade inlet",
+  "cover_w": 1000,
+  "cover_h": 1702,
+  "body_md": "## The brief\n\nThe building sits in the 15 to 35 metre height category of NBC 2016, with apartments above a commercial ground floor and a basement car park. The owner needed a complete fire protection design that the contractor could build from and that would support the fire NOC application.\n\n## What we designed\n\n- A downcomer system with landing valves and first-aid hose reels on every floor\n- Wet-pipe automatic sprinklers: ordinary hazard in the basement car park and light hazard in the ground-floor shops\n- A terrace fire water tank with a terrace fire pump and bypass, because gravity head alone could not give the required pressure at the upper outlets\n- A fire brigade inlet at road level and floor control stations with flow switches\n- Fire extinguishers on every floor\n- Hydraulic isometrics, testing and commissioning notes, and standard installation details\n\n![Fire protection schematic of a basement plus six-floor building in Dabolim, Goa, with terrace tank, fire pump, downcomer, hose reels and fire brigade inlet](/projects/dabolim-fire-schematic.png \"Fire protection schematic: terrace tank and fire pump feeding the downcomer, with landing valves and hose reels on each floor (sheet FP-103).\")\n\n## Sprinklers coordinated with the structure\n\nBasement piping is exposed, so the mains run below the structural beams with upright sprinklers at code clearance from the slab, and headroom over the parking bays was checked in section. Sprinkler spacing, coverage per head and distance from walls follow IS 15105 for each hazard class.\n\n![Isometric of the basement sprinkler network with pipe sizes and run lengths, Dabolim, Goa](/projects/dabolim-sprinkler-isometric.png \"Basement sprinkler isometric with pipe sizes and run lengths for the hydraulic calculation (sheet FP-102).\")\n\n![Section through the basement car park showing sprinkler mains below the beams](/projects/dabolim-basement-section.png \"Section through the basement: sprinkler mains below the beams, clear of the parked cars.\")\n",
+  "faqs": [
+   [
+    "Which fire protection system does a 15 to 35 m building need under NBC 2016?",
+    "It depends on the occupancy and height. For this building, the NBC 2016 minimum requirements called for a downcomer with landing valves, first-aid hose reels on every floor, fire extinguishers, a terrace fire water tank, and sprinklers in the basement and designated areas. We check the table for each building's occupancy and height."
+   ],
+   [
+    "Why was a terrace fire pump needed?",
+    "The terrace tank could not give the minimum residual pressure required at the upper outlets by gravity alone, so a terrace pump keeps the downcomer pressurised."
+   ]
+  ],
+  "body_html": "<h2>The brief</h2>\n<p>The building sits in the 15 to 35 metre height category of NBC 2016, with apartments above a commercial ground floor and a basement car park. The owner needed a complete fire protection design that the contractor could build from and that would support the fire NOC application.</p>\n<h2>What we designed</h2>\n<ul>\n<li>A downcomer system with landing valves and first-aid hose reels on every floor</li>\n<li>Wet-pipe automatic sprinklers: ordinary hazard in the basement car park and light hazard in the ground-floor shops</li>\n<li>A terrace fire water tank with a terrace fire pump and bypass, because gravity head alone could not give the required pressure at the upper outlets</li>\n<li>A fire brigade inlet at road level and floor control stations with flow switches</li>\n<li>Fire extinguishers on every floor</li>\n<li>Hydraulic isometrics, testing and commissioning notes, and standard installation details</li>\n</ul>\n<p><img src=\"/projects/dabolim-fire-schematic.png\" alt=\"Fire protection schematic of a basement plus six-floor building in Dabolim, Goa, with terrace tank, fire pump, downcomer, hose reels and fire brigade inlet\" title=\"Fire protection schematic: terrace tank and fire pump feeding the downcomer, with landing valves and hose reels on each floor (sheet FP-103).\"></p>\n<h2>Sprinklers coordinated with the structure</h2>\n<p>Basement piping is exposed, so the mains run below the structural beams with upright sprinklers at code clearance from the slab, and headroom over the parking bays was checked in section. Sprinkler spacing, coverage per head and distance from walls follow IS 15105 for each hazard class.</p>\n<p><img src=\"/projects/dabolim-sprinkler-isometric.png\" alt=\"Isometric of the basement sprinkler network with pipe sizes and run lengths, Dabolim, Goa\" title=\"Basement sprinkler isometric with pipe sizes and run lengths for the hydraulic calculation (sheet FP-102).\"></p>\n<p><img src=\"/projects/dabolim-basement-section.png\" alt=\"Section through the basement car park showing sprinkler mains below the beams\" title=\"Section through the basement: sprinkler mains below the beams, clear of the parked cars.\"></p>\n",
+  "status": "published",
+  "updated_at": "2026-10-21T00:00:00.000Z"
+ },
+ {
+  "slug": "plumbing-design-vasco-da-gama",
+  "sort_order": 2,
+  "short": "Plumbing, Vasco da Gama",
+  "title": "Plumbing design for a mixed-use building with stack parking, Vasco da Gama",
+  "heading": "Plumbing design for a mixed-use building with stack parking in Vasco da Gama",
+  "seo_title": "Plumbing Design, Mixed-Use Building, Vasco | IMI Design",
+  "excerpt": "Water supply and drainage design to NBC 2016 Part 9 for a stilt plus eight-floor mixed-use building with stack parking in Vasco da Gama, Goa.",
+  "keywords": "plumbing design Vasco da Gama, plumbing consultant Goa, water supply design NBC 2016, drainage design building Goa, MEP consultant Vasco",
+  "location": "Vasco da Gama, Goa",
+  "summary": "Water supply and drainage for a stilt plus eight-floor building: 75,000 L sump, 30,000 L overhead tank, separate grey, black and rainwater stacks.",
+  "lede": "Shops and apartments over a stilt level with twin mechanical stack parking, eight floors above. We designed the complete water supply and drainage systems.",
+  "services": [
+   "services/plumbing-design/"
+  ],
+  "facts": [
+   [
+    "Location",
+    "Vasco da Gama, Goa"
+   ],
+   [
+    "Service",
+    "Plumbing: water supply and drainage"
+   ],
+   [
+    "Building",
+    "Stilt with stack parking, eight upper floors"
+   ],
+   [
+    "Codes",
+    "NBC 2016 Part 9, IS 2065, IS 1172"
+   ],
+   [
+    "Package",
+    "17 A0 sheets, April 2026"
+   ]
+  ],
+  "cover_url": "/projects/vasco-drainage-isometric.png",
+  "cover_alt": "Drainage isometric from first-floor toilets and kitchen to the inspection chamber, mixed-use building in Vasco da Gama",
+  "cover_w": 1000,
+  "cover_h": 1298,
+  "body_md": "## Water supply\n\nWater is stored in a 75,000 litre underground sump, which includes a 25,000 litre reserve for fire fighting, and pumped by transfer pumps to a 30,000 litre overhead tank that feeds the building by gravity. Every floor has its own isolation valves for maintenance, and showers get hot water from electric heaters.\n\n## Drainage\n\nGrey water and black water run in separate stacks, sized from drainage fixture units to NBC 2016, with vents to prevent trap siphonage. Rainwater from the roof and terraces is collected separately to the storm drains. Below the stilt level, drainage is carried under the stack parking to inspection chambers and the underground network.\n\n![Drainage isometric from first-floor toilets and kitchen to the inspection chamber, mixed-use building in Vasco da Gama](/projects/vasco-drainage-isometric.png \"Drainage isometric from the first-floor toilets and kitchen down to the inspection chamber (sheet DR-109).\")\n\n## Details the contractor can build from\n\nEach toilet and kitchen is drawn at 1:20 in plan and isometric, with every pipe size, slope, floor trap and cleanout located, so nothing is left to be decided on site.\n\n![Enlarged toilet and kitchen drainage plan at 1:20 with pipe sizes and cleanouts](/projects/vasco-toilet-drainage-plan.png \"Enlarged drainage plan of a toilet and kitchen at 1:20 (sheet DR-109).\")\n",
+  "faqs": [],
+  "body_html": "<h2>Water supply</h2>\n<p>Water is stored in a 75,000 litre underground sump, which includes a 25,000 litre reserve for fire fighting, and pumped by transfer pumps to a 30,000 litre overhead tank that feeds the building by gravity. Every floor has its own isolation valves for maintenance, and showers get hot water from electric heaters.</p>\n<h2>Drainage</h2>\n<p>Grey water and black water run in separate stacks, sized from drainage fixture units to NBC 2016, with vents to prevent trap siphonage. Rainwater from the roof and terraces is collected separately to the storm drains. Below the stilt level, drainage is carried under the stack parking to inspection chambers and the underground network.</p>\n<p><img src=\"/projects/vasco-drainage-isometric.png\" alt=\"Drainage isometric from first-floor toilets and kitchen to the inspection chamber, mixed-use building in Vasco da Gama\" title=\"Drainage isometric from the first-floor toilets and kitchen down to the inspection chamber (sheet DR-109).\"></p>\n<h2>Details the contractor can build from</h2>\n<p>Each toilet and kitchen is drawn at 1:20 in plan and isometric, with every pipe size, slope, floor trap and cleanout located, so nothing is left to be decided on site.</p>\n<p><img src=\"/projects/vasco-toilet-drainage-plan.png\" alt=\"Enlarged toilet and kitchen drainage plan at 1:20 with pipe sizes and cleanouts\" title=\"Enlarged drainage plan of a toilet and kitchen at 1:20 (sheet DR-109).\"></p>\n",
+  "status": "published",
+  "updated_at": "2026-10-21T00:00:00.000Z"
+ },
+ {
+  "slug": "villa-plumbing-arossim",
+  "sort_order": 3,
+  "short": "Villa plumbing, Arossim",
+  "title": "Plumbing design for a single-family villa, Arossim",
+  "heading": "Plumbing design for a single-family villa in Arossim",
+  "seo_title": "Villa Plumbing Design, Arossim, Goa | IMI Design Project",
+  "excerpt": "Hot and cold water, solar water heating, booster pumps and drainage design for the reconstruction and extension of a family villa in Arossim, Goa.",
+  "keywords": "villa plumbing design Goa, villa MEP consultant Goa, solar water heater design villa, plumbing consultant Mormugao, water supply design villa",
+  "location": "Arossim, Mormugao, Goa",
+  "summary": "Hot and cold water, solar water heating, booster pumps and drainage for the reconstruction and extension of a family villa.",
+  "lede": "The reconstruction and extension of a family home on two floors. We sized the water supply from a demand calculation and designed every bathroom, the kitchen and the drainage.",
+  "services": [
+   "services/plumbing-design/"
+  ],
+  "facts": [
+   [
+    "Location",
+    "Arossim, Mormugao, Goa"
+   ],
+   [
+    "Service",
+    "Plumbing: water supply and drainage"
+   ],
+   [
+    "Building",
+    "Villa reconstruction and extension, G+1"
+   ],
+   [
+    "Codes",
+    "NBC 2016 Part 9, IS 2065, IS 1172"
+   ],
+   [
+    "Package",
+    "22 A3 sheets, March 2026"
+   ]
+  ],
+  "cover_url": "/projects/arossim-water-schematic.png",
+  "cover_alt": "Water supply schematic of a two-storey villa in Arossim, Goa, with hot and cold water to every fixture, overhead tank, booster pumps and solar water heater",
+  "cover_w": 1400,
+  "cover_h": 455,
+  "body_md": "## Sized from a demand calculation\n\n| Item | Design value |\n|---|---|\n| Occupants | 14 people |\n| Hot water demand | 560 litres a day, at 40 litres per person |\n| Underground tank | 4,000 litres |\n| Overhead tank | 2,000 litres |\n| Transfer pump | 6 m³/h at 20 m head |\n| Booster set | 1 duty and 1 standby, 6 m³/h at 20 m head, with pressure control (optional) |\n| Solar water heater | 500 litres a day with 3 kW electric backup |\n\nHot and cold water run in CPVC to every fixture, with isolation valves for each bathroom. Pipe sizes come from water supply fixture units to NBC 2016.\n\n![Water supply schematic of a two-storey villa in Arossim, Goa, with hot and cold water to every fixture, overhead tank, booster pumps and solar water heater](/projects/arossim-water-schematic.png \"Water supply schematic with fixture units and pipe sizes for every fixture (sheet WS-109).\")\n\n## Every bathroom drawn in 3D\n\nIsometrics of each toilet, the utility and the kitchen show the plumber every pipe size, valve and connection height.\n\n![Isometric views of the ground-floor toilets, utility and kitchen water supply in the Arossim villa](/projects/arossim-toilet-isometrics.png \"Ground-floor toilet, utility and kitchen isometrics (sheet WS-110).\")\n\n## Drainage\n\nSoil, waste and vent stacks with traps and cleanouts, roof rainwater pipes, and a trapped gully chamber before disposal to the soak pit.\n",
+  "faqs": [],
+  "body_html": "<h2>Sized from a demand calculation</h2>\n<table>\n<thead>\n<tr>\n<th>Item</th>\n<th>Design value</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Occupants</td>\n<td>14 people</td>\n</tr>\n<tr>\n<td>Hot water demand</td>\n<td>560 litres a day, at 40 litres per person</td>\n</tr>\n<tr>\n<td>Underground tank</td>\n<td>4,000 litres</td>\n</tr>\n<tr>\n<td>Overhead tank</td>\n<td>2,000 litres</td>\n</tr>\n<tr>\n<td>Transfer pump</td>\n<td>6 m³/h at 20 m head</td>\n</tr>\n<tr>\n<td>Booster set</td>\n<td>1 duty and 1 standby, 6 m³/h at 20 m head, with pressure control (optional)</td>\n</tr>\n<tr>\n<td>Solar water heater</td>\n<td>500 litres a day with 3 kW electric backup</td>\n</tr>\n</tbody></table>\n<p>Hot and cold water run in CPVC to every fixture, with isolation valves for each bathroom. Pipe sizes come from water supply fixture units to NBC 2016.</p>\n<p><img src=\"/projects/arossim-water-schematic.png\" alt=\"Water supply schematic of a two-storey villa in Arossim, Goa, with hot and cold water to every fixture, overhead tank, booster pumps and solar water heater\" title=\"Water supply schematic with fixture units and pipe sizes for every fixture (sheet WS-109).\"></p>\n<h2>Every bathroom drawn in 3D</h2>\n<p>Isometrics of each toilet, the utility and the kitchen show the plumber every pipe size, valve and connection height.</p>\n<p><img src=\"/projects/arossim-toilet-isometrics.png\" alt=\"Isometric views of the ground-floor toilets, utility and kitchen water supply in the Arossim villa\" title=\"Ground-floor toilet, utility and kitchen isometrics (sheet WS-110).\"></p>\n<h2>Drainage</h2>\n<p>Soil, waste and vent stacks with traps and cleanouts, roof rainwater pipes, and a trapped gully chamber before disposal to the soak pit.</p>\n",
+  "status": "published",
+  "updated_at": "2026-10-21T00:00:00.000Z"
+ },
+ {
+  "slug": "plotted-development-infrastructure-issorcim",
+  "sort_order": 4,
+  "short": "Plotted development, Issorcim",
+  "title": "Roads and utilities for a 21-plot development, Issorcim",
+  "heading": "Roads and utilities for a 21-plot development in Issorcim",
+  "seo_title": "Roads & Utilities, Plotted Development, Goa | IMI Design",
+  "excerpt": "Road, drainage, sewer, water supply, hydrant and street lighting design in Civil 3D for a 21-plot development in Issorcim, Mormugao, Goa.",
+  "keywords": "plotted development design Goa, road and drainage design Goa, layout infrastructure design, Civil 3D road design, sewer and water supply layout Goa, plot layout utilities",
+  "location": "Issorcim, Mormugao, Goa",
+  "summary": "Road alignment, U-drains, sewer, water supply, hydrants, street lighting and a utility corridor, designed in Civil 3D.",
+  "lede": "Everything a new layout needs before the first plot is sold: internal road, storm water, sewer, potable water, fire hydrants, street lighting and ducts for power, telecom and gas.",
+  "services": [
+   "services/infrastructure-design/"
+  ],
+  "facts": [
+   [
+    "Location",
+    "Issorcim, Mormugao, Goa"
+   ],
+   [
+    "Service",
+    "Infrastructure design in Civil 3D"
+   ],
+   [
+    "Layout",
+    "21 plots, two road alignments"
+   ],
+   [
+    "Codes",
+    "IRC 86, IRC:SP:42, IRC 98, MoRTH, CPHEEO, IS 4111"
+   ],
+   [
+    "Package",
+    "17 A0 sheets, July 2026"
+   ]
+  ],
+  "cover_url": "/projects/issorcim-master-plan.png",
+  "cover_alt": "Master plan of a 21-plot development in Issorcim, Goa, showing the road alignment with chainages, U-drains, manholes, hydrants and street lights",
+  "cover_w": 1400,
+  "cover_h": 1054,
+  "body_md": "## One corridor, every service\n\nWe designed the road and the services within it together, so the U-drains, sewer, water main, hydrants, street lights and utility ducts each have their own place in the cross section with the clearances the codes require.\n\n![Master plan of a 21-plot development in Issorcim, Goa, showing the road alignment with chainages, U-drains, manholes, hydrants and street lights](/projects/issorcim-master-plan.png \"Master plan with chainages, U-drains, manholes, hydrants, street lights and the water tanks (sheet 04).\")\n\n## What we designed\n\n- Horizontal and vertical road alignment, with cross sections every 10 metres\n- U-drains and catch pits set to invert levels for positive drainage\n- Sewer lines, manholes and inspection chambers\n- Borewell, underground sump, pump house and an elevated overhead tank\n- Water mains and fire hydrants\n- Street lighting and electrical distribution pillars\n- A utility corridor for electricity, telecom and gas\n- Quantities of material\n\n![Longitudinal road profile with design and ground levels, vertical curves and U-drain invert levels](/projects/issorcim-road-profile.png \"Longitudinal profile with design and existing levels, vertical curves and U-drain inverts.\")\n\n![Road cross sections at 10 m intervals showing pavement and U-drains](/projects/issorcim-cross-sections.png \"Cross sections at 10 m intervals.\")\n\n![Plan and elevation of the overhead water tank on RCC staging](/projects/issorcim-overhead-tank.png \"Overhead water tank on RCC staging, plan and elevation (sheet 35).\")\n",
+  "faqs": [],
+  "body_html": "<h2>One corridor, every service</h2>\n<p>We designed the road and the services within it together, so the U-drains, sewer, water main, hydrants, street lights and utility ducts each have their own place in the cross section with the clearances the codes require.</p>\n<p><img src=\"/projects/issorcim-master-plan.png\" alt=\"Master plan of a 21-plot development in Issorcim, Goa, showing the road alignment with chainages, U-drains, manholes, hydrants and street lights\" title=\"Master plan with chainages, U-drains, manholes, hydrants, street lights and the water tanks (sheet 04).\"></p>\n<h2>What we designed</h2>\n<ul>\n<li>Horizontal and vertical road alignment, with cross sections every 10 metres</li>\n<li>U-drains and catch pits set to invert levels for positive drainage</li>\n<li>Sewer lines, manholes and inspection chambers</li>\n<li>Borewell, underground sump, pump house and an elevated overhead tank</li>\n<li>Water mains and fire hydrants</li>\n<li>Street lighting and electrical distribution pillars</li>\n<li>A utility corridor for electricity, telecom and gas</li>\n<li>Quantities of material</li>\n</ul>\n<p><img src=\"/projects/issorcim-road-profile.png\" alt=\"Longitudinal road profile with design and ground levels, vertical curves and U-drain invert levels\" title=\"Longitudinal profile with design and existing levels, vertical curves and U-drain inverts.\"></p>\n<p><img src=\"/projects/issorcim-cross-sections.png\" alt=\"Road cross sections at 10 m intervals showing pavement and U-drains\" title=\"Cross sections at 10 m intervals.\"></p>\n<p><img src=\"/projects/issorcim-overhead-tank.png\" alt=\"Plan and elevation of the overhead water tank on RCC staging\" title=\"Overhead water tank on RCC staging, plan and elevation (sheet 35).\"></p>\n",
+  "status": "published",
+  "updated_at": "2026-10-21T00:00:00.000Z"
+ }
+]

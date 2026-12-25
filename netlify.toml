@@ -1,0 +1,27 @@
+# IMI Design practice app (app.imidesign.in), built by Netlify from this repo
+[build]
+  base = "source"
+  command = "npm ci && node build.mjs"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+# Always fetch fresh code after an update
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Cache-Control = "no-cache"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+
+[[headers]]
+  for = "/icons/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
+
+# Single-page app: every address opens the app
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
